@@ -75,6 +75,7 @@ Direct supporting work may use a cascaded speech stack or focus on one layer rat
 - **VoiceAgentBench: Are Voice Assistants ready for agentic tasks?** *Dhruv Jain et al.* arXiv 2025. [[Paper](https://arxiv.org/abs/2510.07978)] [[Code](https://github.com/ola-krutrim/VoiceAgentBench)] [[Dataset](https://huggingface.co/datasets/krutrim-ai-labs/VoiceAgentBench)]
 - **Audio2Tool: Speak, Call, Act - A Dataset for Benchmarking Speech Tool Use**. *Ramit Pahwa et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2604.22821)] [[Project](https://audio2tool.github.io/)]
 - **Full-Duplex-Bench-v3: Benchmarking Tool Use for Full-Duplex Voice Agents Under Real-World Disfluency**. *Guan-Ting Lin et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2604.04847)] [[Code and Data](https://github.com/DanielLin94144/Full-Duplex-Bench/tree/main/v3)]
+- **AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?** *Sungguk Cha*. arXiv 2026. [[Paper](https://arxiv.org/abs/2612.30293)] [[Code and Data](https://huggingface.co/datasets/sungguk/aicc-bench)] [[Demo](https://sunggukcha.github.io/aicc-bench/)]
 - **τ-Voice: Benchmarking Full-Duplex Voice Agents on Real-World Domains**. *Soham Ray et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2603.13686)]
 
 ### Full-Duplex Interaction
